@@ -101,7 +101,7 @@ Esse processo de "pegar um dado novo e usar o modelo para prever uma categoria" 
 
 ---
 
-## ⚠️ Confusão comum: Algoritmo × Modelo
+## ⚠️ Confusão comum: Algoritmo e Modelo
 
 Esse é o par de termos que mais gera confusão em quem está começando:
 
