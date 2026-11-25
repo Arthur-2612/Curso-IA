@@ -233,90 +233,20 @@ O **FP-Growth** foi criado para superar a lentidão do Apriori:
 
 ---
 
-## 7. Laboratório Prático em Python
+## 7. Laboratório Prático em Python (Arquivo Separado)
 
-Abaixo temos um código em Python puro (sem necessidade de instalar bibliotecas pesadas), que demonstra o cálculo exato do **Suporte, Confiança e Lift** para uma base transacional:
+> 💡 **Código Prático Separado:** O script executável contendo o cálculo completo de Suporte, Confiança e Lift (incluindo a reprodução exata dos slides) está disponível no arquivo **[aula_06_exemplo.py](file:///c:/Users/arthur.silva/Downloads/Curso-IA/MACHINE_LEARNING/AULA_06/aula_06_exemplo.py)** na mesma pasta.
+> 
+> Para executar no terminal:
+> ```bash
+> python MACHINE_LEARNING/AULA_06/aula_06_exemplo.py
+> ```
 
-```python
-"""
-LABORATÓRIO PRÁTICO: MINERAÇÃO DE REGRAS DE ASSOCIAÇÃO
-Cálculo de Suporte, Confiança e Lift em Python Didático.
-"""
-
-# ==============================================================================
-# PASSO 1: BASE DE TRANSAÇÕES DO SUPERMERCADO
-# Cada lista interna representa os itens comprados por um cliente no caixa
-# ==============================================================================
-transacoes = [
-    {"pao", "leite", "manteiga"},
-    {"pao", "manteiga"},
-    {"cerveja", "fralda", "amendoim"},
-    {"pao", "leite", "manteiga", "cafe"},
-    {"cerveja", "fralda"},
-    {"pao", "leite", "cafe"},
-    {"cerveja", "amendoim"},
-    {"pao", "manteiga", "cafe"}
-]
-
-total_transacoes = len(transacoes)
-print(f"Total de compras registradas: {total_transacoes}\n")
-
-# ==============================================================================
-# PASSO 2: FUNÇÕES AUXILIARES DE CÁLCULO
-# ==============================================================================
-def calcular_suporte(itens):
-    """Calcula a proporção de transações que contêm todos os itens informados."""
-    itens_set = set(itens) if isinstance(itens, (list, tuple)) else {itens}
-    ocorrencias = sum(1 for t in transacoes if itens_set.issubset(t))
-    return ocorrencias / total_transacoes
-
-def avaliar_regra(antecedente, consequente):
-    """Calcula Suporte, Confiança e Lift da regra: antecedente -> consequente."""
-    sup_antecedente = calcular_suporte(antecedente)
-    sup_consequente = calcular_suporte(consequente)
-    
-    itens_unidos = [antecedente, consequente]
-    sup_conjunto = calcular_suporte(itens_unidos)
-    
-    # Confiança = P(A e B) / P(A)
-    confianca = sup_conjunto / sup_antecedente if sup_antecedente > 0 else 0
-    
-    # Lift = Confiança / P(B)
-    lift = confianca / sup_consequente if sup_consequente > 0 else 0
-    
-    return {
-        "regra": f"{{{antecedente}}} -> {{{consequente}}}",
-        "suporte": sup_conjunto,
-        "confianca": confianca,
-        "lift": lift
-    }
-
-# ==============================================================================
-# PASSO 3: AVALIANDO REGRAS DE INTERESSE
-# ==============================================================================
-regras_teste = [
-    ("pao", "manteiga"),
-    ("cerveja", "fralda"),
-    ("cafe", "leite"),
-    ("cerveja", "pao")
-]
-
-print(f"{'REGRA':<25} | {'SUPORTE':<10} | {'CONFIANÇA':<10} | {'LIFT':<8} | {'INTERPRETAÇÃO'}")
-print("-" * 75)
-
-for ant, cons in regras_teste:
-    res = avaliar_regra(ant, cons)
-    
-    # Interpretando o Lift
-    if res["lift"] > 1.0:
-        interpretacao = "Associação Positiva! 🚀"
-    elif res["lift"] == 1.0:
-        interpretacao = "Independente (neutro) 🛑"
-    else:
-        interpretacao = "Associação Negativa 🔄"
-        
-    print(f"{res['regra']:<25} | {res['suporte']*100:>8.1f}% | {res['confianca']*100:>8.1f}% | {res['lift']:>8.2f} | {interpretacao}")
-```
+### O Que Esse Script Demonstra Passo a Passo:
+1. **Base de Supermercado:** 8 cestas de compras com produtos comuns (pão, leite, manteiga, café, cerveja, fralda, amendoim).
+2. **Funções Matemáticas:** Implementação direta e sem bibliotecas pesadas de `calcular_suporte` e `avaliar_regra`.
+3. **Avaliação Automatizada:** Geração da tabela comparativa com classificação da regra (Associação Positiva $\text{Lift} > 1$, Neutra $\text{Lift} = 1$ ou Negativa $\text{Lift} < 1$).
+4. **Reprodução do Estudo dos Slides:** Verificação com 6 transações das regras de Calça, Camisa e Boné comprovando porque o Lift resultou em $1{,}00$.
 
 ### O Que os Resultados Revelam?
 - Regras como `{cerveja} -> {fralda}` e `{pao} -> {manteiga}` apresentam **$\text{Lift} > 1$**, provando cientificamente que um produto alavanca a venda do outro.
