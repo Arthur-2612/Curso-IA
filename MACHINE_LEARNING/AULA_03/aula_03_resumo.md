@@ -122,6 +122,40 @@ Um conceito importante é se a técnica utilizada é **supervisionada** ou **nã
 
 ---
 
+## 5. Conceitos Centrais: Generalização, Overfitting e Underfitting
+
+Para que qualquer uma dessas tarefas tenha utilidade prática no mundo real, o modelo treinado precisa ser capaz de **generalizar** — ou seja, acertar previsões em dados inéditos que ele nunca viu durante o treinamento.
+
+```
+       UNDERFITTING                        MODELO IDEAL                        OVERFITTING
+    (Subajuste / Muito simples)          (Boa Generalização)             (Sobreajuste / Decorou)
+    
+         ●         ●                          ●         ●                     ●─────────●
+            ●   ●                                ●   ●                       /     ●     \
+       ───────●───────                      ╭──────●──────╮                 ●             ●
+            ●   ●                            ●     ●     ●                   \     ●     /
+         ●         ●                          ●         ●                     ●─────────●
+    (Erro alto no treino e teste)      (Equilíbrio viés-variância)       (Erro zero no treino, erra no teste)
+```
+
+- **Underfitting (Subajuste):** O algoritmo é excessivamente simples ou os dados são insuficientes. Ele não aprende nem os padrões básicos do conjunto de treino (alto viés).
+- **Overfitting (Sobreajuste):** O algoritmo é excessivamente complexo e "decora" o ruído e particularidades dos dados de treino. Ele atinge 100% de acurácia no treino, mas erra grosseiramente com dados novos (alta variância).
+- **Como mitigar?** Separação estrita em bases de **Treino e Teste**, validação cruzada (*K-Fold Cross-Validation*) e técnicas de regularização.
+
+---
+
+## 💻 Laboratório Prático em Python
+
+> 💡 **Código Prático Separado:** O script executável contendo a demonstração em código das 4 tarefas principais de ML está no arquivo **[aula_03_exemplo.py](file:///c:/Users/arthur.silva/Downloads/Curso-IA/MACHINE_LEARNING/AULA_03/aula_03_exemplo.py)** na mesma pasta.
+>
+> Para executar no terminal:
+> ```bash
+> python MACHINE_LEARNING/AULA_03/aula_03_exemplo.py
+> ```
+> O script demonstra com clareza a sintaxe e a lógica para resolver cada uma das 4 tarefas usando `scikit-learn` e Python nativo.
+
+---
+
 ## Conclusão
 
 As quatro tarefas centrais do curso — **classificação, regressão, agrupamento e regras de associação** — formam a base para entender como diferentes algoritmos de machine learning são aplicados a diferentes tipos de problema, dependendo do tipo de dado que se deseja prever (categórico, numérico) ou do objetivo (agrupar dados, encontrar associações).
