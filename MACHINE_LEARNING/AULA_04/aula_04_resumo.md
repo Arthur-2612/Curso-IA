@@ -417,6 +417,22 @@ O script implementa **passo a passo** de forma simples e didática:
 
 ---
 
+## 📐 Guia Rápido de Fórmulas Matemáticas de Avaliação
+
+### Classificação
+- **Acurácia:** $\text{Acurácia} = \frac{VP + VN}{VP + VN + FP + FN}$
+- **Precisão:** $\text{Precisão} = \frac{VP}{VP + FP}$
+- **Recall (Sensibilidade):** $\text{Recall} = \frac{VP}{VP + FN}$
+- **F1-Score:** $\text{F1} = 2 \times \frac{\text{Precisão} \times \text{Recall}}{\text{Precisão} + \text{Recall}}$
+
+### Regressão
+- **MAE (Erro Médio Absoluto):** $\text{MAE} = \frac{1}{n}\sum_{i=1}^{n}|y_i - \hat{y}_i|$
+- **MSE (Erro Médio Quadrático):** $\text{MSE} = \frac{1}{n}\sum_{i=1}^{n}(y_i - \hat{y}_i)^2$
+- **RMSE (Raiz do Erro Quadrático):** $\text{RMSE} = \sqrt{\frac{1}{n}\sum_{i=1}^{n}(y_i - \hat{y}_i)^2}$
+- **$R^2$ (Coeficiente de Determinação):** $R^2 = 1 - \frac{\sum(y_i - \hat{y}_i)^2}{\sum(y_i - \bar{y})^2}$
+
+---
+
 ## 🎯 Exercício Prático Sugerido
 
 1. Suponha que você treinou um modelo de detecção de spam e obteve a seguinte matriz de confusão:
