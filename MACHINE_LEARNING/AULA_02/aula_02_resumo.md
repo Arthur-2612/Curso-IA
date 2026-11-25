@@ -95,6 +95,18 @@ Essas transformações ainda não são explicadas em detalhe — a aula sinaliza
 - Dados podem ser **numéricos** ou **categóricos** — e essa distinção afeta o tratamento matemático, tanto para atributos comuns quanto para a classe.
 - É possível converter entre os dois tipos: **discretização** (numérico → categórico) e o caminho inverso (categórico → numérico), assunto do pré-processamento.
 
+## 💻 Laboratório Prático em Python
+
+> 💡 **Código Prático Separado:** O exemplo executável que demonstra na prática a criação de DataFrames, inspeção de atributos e a separação entre Matriz $X$ e Vetor $y$ está no arquivo **[aula_02_exemplo.py](file:///c:/Users/arthur.silva/Downloads/Curso-IA/MACHINE_LEARNING/AULA_02/aula_02_exemplo.py)** na mesma pasta.
+>
+> Para executar no terminal:
+> ```bash
+> python MACHINE_LEARNING/AULA_02/aula_02_exemplo.py
+> ```
+> O script exemplifica como cada tipo de dado (nominal, ordinal, discreto, contínuo) é manipulado no `pandas` e estruturado para alimentar algoritmos de ML.
+
+---
+
 ## 🎯 Exercício prático sugerido
 
 Pegue o exemplo que você mesmo criou no exercício da Aula 01 (aquela decisão do seu trabalho que vira problema de ML) e agora detalhe:
