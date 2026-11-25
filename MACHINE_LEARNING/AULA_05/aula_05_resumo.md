@@ -247,89 +247,21 @@ O **Dendrograma** é um gráfico em formato de árvore que ilustra visualmente c
 
 ---
 
-## 8. Laboratório Prático em Python
+## 8. Laboratório Prático em Python (Arquivo Separado)
 
-Vamos criar um código limpo, didático e 100% reproduzível utilizando o `scikit-learn`. Compararemos o comportamento do **K-Means** e do **DBSCAN** no mesmo conjunto de dados contendo clusters claros e alguns pontos de ruído.
+> 💡 **Código Prático Separado:** O script executável com a comparação prática entre K-Means e DBSCAN está disponível no arquivo **[aula_05_exemplo.py](file:///c:/Users/arthur.silva/Downloads/Curso-IA/MACHINE_LEARNING/AULA_05/aula_05_exemplo.py)** na mesma pasta.
+> 
+> Para executar no terminal:
+> ```bash
+> python MACHINE_LEARNING/AULA_05/aula_05_exemplo.py
+> ```
 
-```python
-"""
-LABORATÓRIO PRÁTICO: K-MEANS vs DBSCAN
-Demonstração didática de agrupamento não supervisionado com Scikit-Learn.
-"""
-
-import numpy as np
-from sklearn.datasets import make_blobs
-from sklearn.cluster import KMeans, DBSCAN
-from sklearn.preprocessing import StandardScaler
-
-# ==============================================================================
-# PASSO 1: CRIANDO DADOS SINTÉTICOS COM ALGUNS RUÍDOS
-# ==============================================================================
-# Criamos 3 grupos naturais (blobs)
-X_blobs, _ = make_blobs(n_samples=150, centers=3, cluster_std=0.6, random_state=42)
-
-# Adicionamos propositalmente 5 pontos dispersos (outliers/ruídos)
-ruidos = np.array([
-    [10.0, 10.0],
-    [-8.0, 12.0],
-    [5.0, -8.0],
-    [12.0, -2.0],
-    [-10.0, -10.0]
-])
-X = np.vstack([X_blobs, ruidos])
-
-# ==============================================================================
-# PASSO 2: PADRONIZAÇÃO DAS CARACTERÍSTICAS (MUITO IMPORTANTE!)
-# Algoritmos baseados em distância exigem que as variáveis estejam na mesma escala.
-# ==============================================================================
-scaler = StandardScaler()
-X_scaled = scaler.fit_transform(X)
-
-print(f"Total de registros a serem agrupados: {len(X_scaled)}")
-print("-" * 60)
-
-# ==============================================================================
-# PASSO 3: APLICANDO O K-MEANS
-# ==============================================================================
-# Definimos K=3 clusters
-kmeans = KMeans(n_clusters=3, random_state=42, n_init=10)
-labels_kmeans = kmeans.fit_predict(X_scaled)
-
-print("📊 RESULTADOS DO K-MEANS:")
-print(f"- Quantidade de clusters definidos: {kmeans.n_clusters}")
-# Contagem de pontos por cluster no K-Means
-for cluster_id in range(3):
-    total = np.sum(labels_kmeans == cluster_id)
-    print(f"  • Cluster {cluster_id}: {total} elementos associados")
-
-print(f"- Coordenadas dos 3 Centróides encontrados (no espaço padronizado):")
-for i, centro in enumerate(kmeans.cluster_centers_):
-    print(f"  Centróide {i}: X={centro[0]:.2f}, Y={centro[1]:.2f}")
-
-print("\n⚠️ Note que o K-Means FORÇOU os 5 pontos de ruído a entrarem em algum grupo!")
-print("-" * 60)
-
-# ==============================================================================
-# PASSO 4: APLICANDO O DBSCAN
-# ==============================================================================
-# eps: raio de vizinhança | min_samples: pontos mínimos para ser denso
-dbscan = DBSCAN(eps=0.4, min_samples=5)
-labels_dbscan = dbscan.fit_predict(X_scaled)
-
-# No DBSCAN, pontos com label -1 são classificados como RUÍDO
-clusters_encontrados = set(labels_dbscan) - {-1}
-total_ruido = np.sum(labels_dbscan == -1)
-
-print("🌐 RESULTADOS DO DBSCAN:")
-print(f"- Clusters descobertos automaticamente: {len(clusters_encontrados)}")
-print(f"- Rótulos identificados: {sorted(list(set(labels_dbscan)))}")
-for cluster_id in sorted(list(clusters_encontrados)):
-    total = np.sum(labels_dbscan == cluster_id)
-    print(f"  • Cluster {cluster_id}: {total} elementos")
-print(f"  • Ruídos descartados (Label -1): {total_ruido} pontos isolados")
-
-print("\n💡 O DBSCAN detectou os clusters naturais e filtrou o ruído sem forçar agrupamento!")
-```
+### O Que Esse Script Demonstra Passo a Passo:
+1. **Geração de Dados Sintéticos:** Criação de 3 grupos naturais com `make_blobs` e adição de 5 pontos dispersos propositais (outliers).
+2. **Padronização Indispensável:** Uso do `StandardScaler` para garantir que as distâncias não sejam distorcidas por variáveis de escalas diferentes.
+3. **Execução do K-Means:** Demonstração de como o K-Means é forçado a absorver os outliers em algum dos clusters existentes, reduzindo a pureza do grupo.
+4. **Execução do DBSCAN:** Descoberta automática da quantidade de clusters e classificação dos 5 pontos isolados como ruído (`-1`).
+5. **Avaliação com Silhouette Score:** Comparação da métrica intrínseca de silhueta entre os dois algoritmos.
 
 ### O Que Aprendemos Executando Esse Código?
 1. **O K-Means** sempre associa 100% dos dados a algum grupo, mesmo que um ponto esteja a quilômetros de distância no gráfico.
