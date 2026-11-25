@@ -123,6 +123,18 @@ Guarde essa distinção: você vai ouvir "modelo de linguagem" (LLM) mais pra fr
 - Fluxo central de ML: `dados + algoritmo → modelo → usado para prever/classificar dados novos`.
 - O exemplo do golfe introduziu, na prática (sem nomear ainda), os conceitos de **features**, **target** e **classificação**.
 
+## 💻 Laboratório Prático em Python
+
+> 💡 **Código Prático Separado:** O exemplo executável que demonstra na prática a diferença entre a **Programação Tradicional** e a **Indução de Machine Learning** está disponível no arquivo **[aula_01_exemplo.py](file:///c:/Users/arthur.silva/Downloads/Curso-IA/MACHINE_LEARNING/AULA_01/aula_01_exemplo.py)** na mesma pasta.
+>
+> Para executar no terminal:
+> ```bash
+> python MACHINE_LEARNING/AULA_01/aula_01_exemplo.py
+> ```
+> O script mostra como um algoritmo de Regressão Linear descobre sozinho a fórmula física $F = 1.8 \cdot C + 32$ a partir de poucos exemplos empíricos, sem que o programador precise digitar a equação.
+
+---
+
 ## 🎯 Exercício prático sugerido
 
 Antes da próxima aula (algoritmos de ML), tente responder por escrito, com suas palavras:
