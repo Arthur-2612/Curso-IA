@@ -375,111 +375,22 @@ $$X_n = \frac{X - X_{min}}{X_{max} - X_{min}}$$
 
 ---
 
-# Exemplo Completo em Python: Da Teoria à Prática
+# Exemplo Prático em Python (Arquivo Separado)
 
-O código abaixo é simples, limpo e direto. Ele implementa **tudo o que foi visto na aula**:
-1. Criação de um dataset com variáveis categóricas e numéricas.
-2. Codificação categórica com One-Hot Encoding (`pd.get_dummies` com `drop_first=True`).
-3. Divisão em Treino e Teste (Hold-Out).
-4. Padronização de variáveis numéricas (`StandardScaler`).
-5. Treinamento de um classificador e avaliação completa (Matriz de Confusão, Acurácia, Precisão, Recall e F1-Score).
-6. Demonstração das métricas de Regressão (MAE, RMSE, MAPE).
+> 💡 **Código Prático Separado:** O exemplo completo e executável está disponível no arquivo dedicado **[aula_04_exemplo.py](file:///c:/Users/arthur.silva/Downloads/Curso-IA/MACHINE_LEARNING/AULA_04/aula_04_exemplo.py)** na mesma pasta.
+> 
+> Para executar no terminal:
+> ```bash
+> python MACHINE_LEARNING/AULA_04/aula_04_exemplo.py
+> ```
 
-```python
-import numpy as np
-import pandas as pd
-from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import StandardScaler
-from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import (
-    confusion_matrix,
-    accuracy_score,
-    precision_score,
-    recall_score,
-    f1_score,
-    mean_absolute_error,
-    root_mean_squared_error,
-    mean_absolute_percentage_error
-)
-
-# ==============================================================================
-# 1. CRIANDO DADOS DE EXEMPLO (CONCESSÃO DE CRÉDITO)
-# ==============================================================================
-# Temos features numéricas (idade, renda), categóricas (historico) e o alvo (aprovado)
-data = {
-    'idade': [25, 45, 35, 52, 23, 40, 60, 31, 29, 48],
-    'renda': [2500, 7000, 4800, 12000, 1800, 6200, 9500, 3100, 2900, 8000],
-    'historico_credito': ['ruim', 'bom', 'bom', 'bom', 'ruim', 'bom', 'bom', 'ruim', 'ruim', 'bom'],
-    'aprovado': [0, 1, 1, 1, 0, 1, 1, 0, 0, 1]  # 1 = Bom (aprovado), 0 = Ruim (reprovado)
-}
-df = pd.DataFrame(data)
-print("--- Dataset Original ---")
-print(df)
-
-# ==============================================================================
-# 2. ENCODING CATEGÓRICO (One-Hot Encoding sem armadilha da dummy)
-# ==============================================================================
-# Convertemos 'historico_credito' em coluna numérica binária
-df_encoded = pd.get_dummies(df, columns=['historico_credito'], drop_first=True)
-print("\n--- Após One-Hot Encoding (drop_first=True) ---")
-print(df_encoded)
-
-# Separando X (atributos) e y (classe alvo)
-X = df_encoded.drop(columns=['aprovado'])
-y = df_encoded['aprovado']
-
-# ==============================================================================
-# 3. DIVISÃO EM TREINO E TESTE (HOLD-OUT)
-# ==============================================================================
-X_treino, X_teste, y_treino, y_teste = train_test_split(
-    X, y, test_size=0.30, random_state=42
-)
-
-# ==============================================================================
-# 4. DIMENSIONAMENTO DE CARACTERÍSTICAS (FEATURE SCALING COM Z-SCORE)
-# ==============================================================================
-# Padronizamos apenas as colunas numéricas de escala contínua (idade e renda)
-scaler = StandardScaler()
-colunas_numericas = ['idade', 'renda']
-
-# Ajustamos no treino e aplicamos no teste (evitando vazamento de dados)
-X_treino[colunas_numericas] = scaler.fit_transform(X_treino[colunas_numericas])
-X_teste[colunas_numericas] = scaler.transform(X_teste[colunas_numericas])
-
-# ==============================================================================
-# 5. TREINAMENTO DO CLASSIFICADOR E AVALIAÇÃO DE PERFORMANCE
-# ==============================================================================
-modelo = LogisticRegression()
-modelo.fit(X_treino, y_treino)
-
-# Previsões nos dados de teste
-y_pred = modelo.predict(X_teste)
-
-print("\n--- Avaliação de Classificação ---")
-cm = confusion_matrix(y_teste, y_pred)
-print("Matriz de Confusão:")
-print(cm)
-print(f"Acurácia:   {accuracy_score(y_teste, y_pred):.2f}")
-print(f"Precisão:   {precision_score(y_teste, y_pred, zero_division=0):.2f}")
-print(f"Recall:     {recall_score(y_teste, y_pred, zero_division=0):.2f}")
-print(f"F1-Score:   {f1_score(y_teste, y_pred, zero_division=0):.2f}")
-
-# ==============================================================================
-# 6. DEMONSTRAÇÃO PRÁTICA DAS MÉTRICAS DE REGRESSÃO
-# ==============================================================================
-# Supondo valores reais de salários e valores previstos por um modelo de regressão
-valores_reais = np.array([3000.0, 4500.0, 6000.0, 8000.0])
-valores_previstos = np.array([3200.0, 4300.0, 6500.0, 7800.0])
-
-mae = mean_absolute_error(valores_reais, valores_previstos)
-rmse = root_mean_squared_error(valores_reais, valores_previstos)
-mape = mean_absolute_percentage_error(valores_reais, valores_previstos)
-
-print("\n--- Avaliação de Regressão ---")
-print(f"MAE  (Erro Médio Absoluto): R$ {mae:.2f}")
-print(f"RMSE (Raiz do Erro Quadrático Médio): R$ {rmse:.2f}")
-print(f"MAPE (Erro Percentual Médio): {mape * 100:.2f}%")
-```
+O script implementa **passo a passo** de forma simples e didática:
+1. **Criação da base simulada:** Atributos numéricos (`idade`, `renda_mensal`), categóricos (`escolaridade`, `historico_inadimplente`) e alvo binário (`aprovado`).
+2. **One-Hot Encoding:** Aplicação do `pd.get_dummies(..., drop_first=True)` para eliminar a armadilha da variável dummy.
+3. **Divisão Treino/Teste:** `train_test_split` estratificado mantendo a proporção das classes.
+4. **Padronização:** `StandardScaler` ajustado no treino e transformado no teste para evitar *data leakage*.
+5. **Classificação & Métricas:** Treinamento da `LogisticRegression` com impressão formatada da Matriz de Confusão, Acurácia, Precisão, Recall e F1-Score.
+6. **Regressão & Métricas:** Treinamento de `LinearRegression` com cálculo e interpretação detalhada de MAE, MSE, RMSE e $R^2$.
 
 ---
 
