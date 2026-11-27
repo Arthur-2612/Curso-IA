@@ -70,14 +70,15 @@ Dessa forma, nenhum termo jamais terá probabilidade zero!
 
 ## 4. Família de Algoritmos Naive Bayes no Scikit-Learn
 
-Dependendo do tipo de dado de entrada, escolhe-se uma variante matemática:
+Dependendo do tipo e distribuição dos dados de entrada, seleciona-se uma variante matemática específica:
 
-1. **GaussianNB (Gaussiano):**  
-   Utilizado para variáveis numéricas contínuas (ex: altura, peso, temperatura, pressão arterial). Assume que as features dentro de cada classe seguem uma distribuição normal (curva de sino $\mathcal{N}(\mu, \sigma^2)$).
-2. **MultinomialNB (Multinomial):**  
-   Ideal para contagens de frequência discreta (ex: contagem de ocorrência de palavras em processamento de linguagem natural / NLP).
-3. **BernoulliNB (Bernoulli):**  
-   Utilizado para variáveis booleanas binárias (ex: 1 se a palavra está presente, 0 se ausente).
+| Variante | Tipo de Dados / Features | Distribuição Assumida | Caso de Uso Típico |
+| :--- | :--- | :--- | :--- |
+| **`GaussianNB`** | Numéricos contínuos (float) | Normal Gaussiana: $P(x_i \mid C) = \frac{1}{\sqrt{2\pi\sigma_c^2}} \exp\left(-\frac{(x_i - \mu_c)^2}{2\sigma_c^2}\right)$ | Diagnósticos médicos, biometria, sensores físicos. |
+| **`MultinomialNB`** | Contagens discretas (inteiros) | Multinomial | Processamento de Texto (NLP), contagem de palavras (Bag of Words / TF-IDF). |
+| **`ComplementNB`** | Contagens desbalanceadas | Multinomial adaptada para classes raras | Classificação de texto com forte desbalanceamento entre classes. |
+| **`BernoulliNB`** | Booleanos binários (0 ou 1) | Bernoulli multivariada | Detecção de presença/ausência de termos, bag-of-words binário. |
+| **`CategoricalNB`** | Categóricos nominais (discretos) | Categórica pura | Dados tabulares categóricos (ex: cor dos olhos, tipo de sangue). |
 
 ---
 
