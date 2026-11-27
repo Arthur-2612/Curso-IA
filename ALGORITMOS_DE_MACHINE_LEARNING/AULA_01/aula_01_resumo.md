@@ -71,17 +71,40 @@ $$\beta_0 = \bar{y} - \beta_1 \bar{x}$$
 
 ## 3. Avaliação da Qualidade do Ajuste
 
-### 3.1 Coeficiente de Determinação ($R^2$)
+### 3.1 Decomposição da Variância: SST, SSR e SSE
 
-O $R^2$ representa a proporção da variância total da variável $y$ que é explicada pelo modelo:
+A variabilidade total observada na variável resposta $y$ pode ser decomposta em duas partes ortogonais:
 
-$$R^2 = 1 - \frac{SS_{res}}{SS_{tot}} = 1 - \frac{\sum (y_i - \hat{y}_i)^2}{\sum (y_i - \bar{y})^2}$$
+$$SS_{tot} = SS_{reg} + SS_{res}$$
+
+$$\sum_{i=1}^n (y_i - \bar{y})^2 = \sum_{i=1}^n (\hat{y}_i - \bar{y})^2 + \sum_{i=1}^n (y_i - \hat{y}_i)^2$$
+
+- **$SS_{tot}$ (Soma Total dos Quadrados):** A dispersão total dos dados em relação à média $\bar{y}$.
+- **$SS_{reg}$ (Soma dos Quadrados da Regressão):** A porção da variação que a reta de regressão conseguiu capturar e explicar.
+- **$SS_{res}$ (Soma dos Quadrados dos Resíduos / SSE):** O erro remanescente não explicado pelo modelo linear.
+
+### 3.2 Coeficiente de Determinação ($R^2$)
+
+O $R^2$ expressa a razão entre a variância explicada e a variância total:
+
+$$R^2 = \frac{SS_{reg}}{SS_{tot}} = 1 - \frac{SS_{res}}{SS_{tot}}$$
 
 - Varia de **0 a 1** (ou 0% a 100%).
 - Em uma regressão linear simples com um único preditor, $R^2 = r^2$.
 - **$R^2$ Ajustado:** Em regressões múltiplas (vários $x$), adicionar qualquer variável aleatória nunca reduz o $R^2$. O $R^2$ ajustado penaliza a inclusão de preditores que não agregam poder explicativo real:
   $$R_{adj}^2 = 1 - \left[ \frac{(1 - R^2)(n - 1)}{n - k - 1} \right]$$
   *(onde $n$ é o número de amostras e $k$ é o número de preditores).*
+
+### 3.3 Testes de Hipótese para os Coeficientes (Estatística $t$ e $p$-valor)
+
+Para cada coeficiente $\beta_j$, formulamos o teste de hipótese:
+- **Hipótese Nula ($H_0$):** $\beta_j = 0$ (a variável não tem qualquer efeito sobre $y$).
+- **Hipótese Alternativa ($H_1$):** $\beta_j \neq 0$ (a variável possui efeito estatisticamente significativo).
+
+A estatística de teste é:
+$$t = \frac{\hat{\beta}_j - 0}{SE(\hat{\beta}_j)}$$
+
+Se o **$p$-valor for $< 0.05$** (nível de significância de 5%), rejeitamos $H_0$ e concluímos que o preditor é estatisticamente relevante.
 
 ---
 
