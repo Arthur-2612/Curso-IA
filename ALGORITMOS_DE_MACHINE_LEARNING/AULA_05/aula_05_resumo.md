@@ -32,8 +32,10 @@ O **Bagging** é a técnica base por trás do Random Forest. Ele introduz divers
 
 1. **Bootstrap (Amostragem com Reposição):**  
    Dado um conjunto de dados original com $N$ linhas, criamos $B$ subconjuntos de tamanho $N$ sorteando linhas aleatoriamente **com reposição**.
-   - Na média estatística, cada subconjunto bootstrap contém cerca de **63.2%** das amostras originais.
-   - Os restantes **36.8%** nunca foram sorteados para aquela árvore específica — essas amostras restantes são chamadas de **Amostras Out-of-Bag (OOB)**.
+   - A probabilidade de um dado registro individual NÃO ser sorteado em uma extração é de $(1 - 1/N)$.
+   - Em $N$ sorteios independentes, a probabilidade do registro ficar completamente de fora de toda a amostra bootstrap converge para o limite de Euler:
+     $$\lim_{N \to \infty} \left(1 - \frac{1}{N}\right)^N = \frac{1}{e} \approx 0.3679 \quad (36.8\%)$$
+   - Logo, **cerca de 63.2% dos dados originais** compõem o subconjunto de treino da árvore, enquanto os **36.8% restantes** formam o conjunto de validação **Out-of-Bag (OOB)**!
 
 2. **Aggregating (Agregação de Resultados):**  
    Treina-se um modelo independente em cada amostra bootstrap em paralelo. No momento da predição:
