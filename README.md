@@ -1,0 +1,84 @@
+# Repositório de Estudos — Curso de Inteligência Artificial & Machine Learning
+
+Este repositório reúne os conteúdos, materiais de apoio, resumos teóricos aprofundados, implementações práticas em Python e notebooks interativos desenvolvidos durante o curso de **Inteligência Artificial e Machine Learning**.
+
+O projeto é estruturado em módulos progressivos, garantindo tanto a compreensão matemática conceitual quanto a aplicação prática no código.
+
+---
+
+## 🗂️ Estrutura do Repositório
+
+```text
+Curso-IA/
+│
+├── MACHINE_LEARNING/                       # Módulo 1: Fundamentos de Machine Learning
+│   ├── AULA_01/ (Introdução e Paradigmas)
+│   ├── AULA_02/ (Definições e Tipos de Aprendizado)
+│   ├── AULA_03/ (Conceitos, Overfitting e Underfitting)
+│   ├── AULA_04/ (Classificação, Regressão, Matriz de Confusão, Scaling e Encoders)
+│   ├── AULA_05/ (Agrupamentos e Clustering)
+│   └── AULA_06/ (Regras de Associação)
+│
+├── ALGORITMOS_DE_MACHINE_LEARNING/          # Módulo 2: Algoritmos Clássicos de Machine Learning
+│   ├── README.md                            # Guia específico do módulo
+│   ├── algoritmos_ml_consolidado.py         # Script master unificando todos os 8 algoritmos
+│   ├── AULA_01/ (Regressão Linear & Correlação de Pearson)
+│   ├── AULA_02/ (Teorema de Bayes & Classificador Naive Bayes)
+│   ├── AULA_03/ (Redes Bayesianas & Grafos Acíclicos Direcionados)
+│   ├── AULA_04/ (Árvores de Decisão & Entropia / Gini)
+│   ├── AULA_05/ (Random Forest & Ensemble Learning)
+│   ├── AULA_06/ (K-Nearest Neighbors - KNN & Padronização)
+│   ├── AULA_07/ (K-Means Clustering & Cotovelo / Silhueta)
+│   └── AULA_08/ (Algoritmo Apriori & Regras de Associação)
+│
+├── requirements.txt                         # Dependências do projeto (scikit-learn, pandas, numpy)
+└── .gitignore                               # Configuração de arquivos ignorados no controle de versão
+```
+
+---
+
+## 🚀 Módulo: Algoritmos de Machine Learning
+
+Cada uma das 8 aulas deste módulo conta com:
+1. **Slides Originais (.pdf):** Material oficial fornecido pelo curso.
+2. **Resumo Teórico (.md):** Material pedagógico e minucioso, explicando deduções matemáticas, intuição geométrica, premissas e interpretações para o mundo real.
+3. **Exemplo Prático (.py):** Código Python autônomo, limpo e didaticamente comentado.
+4. **Notebooks Interativos (.ipynb) & Datasets:** Bases reais como `insurance.csv`, `mt_cars.csv` e `Transacoes.txt`.
+
+### 🌟 Script Master Consolidado
+Para executar uma demonstração completa que percorre todos os 8 algoritmos de forma contínua:
+```bash
+python ALGORITMOS_DE_MACHINE_LEARNING/algoritmos_ml_consolidado.py
+```
+
+---
+
+## 💻 Instalação e Ambiente Virtual
+
+Recomenda-se o uso de um ambiente virtual Python (3.10+):
+
+```bash
+# 1. Clonar o repositório
+git clone https://github.com/usuario/Curso-IA.git
+cd Curso-IA
+
+# 2. Criar e ativar o ambiente virtual
+python -m venv venv
+# No Windows:
+venv\Scripts\activate
+# No Linux/Mac:
+source venv/bin/activate
+
+# 3. Instalar as dependências necessárias
+pip install -r requirements.txt
+```
+
+---
+
+## 🏷️ Padrão de Commits
+
+Todos os commits do repositório seguem rigorosamente a convenção do [Conventional Commits](https://www.conventionalcommits.org/):
+- `feat:` Inclusão de novos scripts executáveis ou novas funcionalidades.
+- `docs:` Adição ou aprimoramento de arquivos Markdown de resumo, slides em PDF ou notebooks.
+- `refactor:` Padronizações estruturais de nomenclatura e organização.
+- `chore:` Configurações auxiliares de ambiente, `.gitignore` e dependências.
