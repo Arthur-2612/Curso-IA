@@ -247,6 +247,21 @@ O **Dendrograma** é um gráfico em formato de árvore que ilustra visualmente c
 
 ---
 
+### 🧭 Guia Prático: Como Escolher o Algoritmo Certo?
+
+```
+Você sabe quantos grupos quer encontrar previamente?
+  ├─► NÃO:
+  │    ├─► Seus dados possuem ruídos, anomalias ou formatos não esféricos? ──► Use DBSCAN
+  │    └─► Deseja explorar a taxonomia em árvore ou dendrograma? ─────────────► Use HIERÁRQUICO
+  │
+  └─► SIM (você definiu K):
+       ├─► Seus dados contêm muitos outliers extremos? ──────────────────────► Use K-MEDOIDS
+       └─► Base grande e grupos aproximadamente esféricos? ──────────────────► Use K-MEANS
+```
+
+---
+
 ## 8. Laboratório Prático em Python (Arquivo Separado)
 
 > 💡 **Código Prático Separado:** O script executável com a comparação prática entre K-Means e DBSCAN está disponível no arquivo **[aula_05_exemplo.py](file:///c:/Users/arthur.silva/Downloads/Curso-IA/MACHINE_LEARNING/AULA_05/aula_05_exemplo.py)** na mesma pasta.
