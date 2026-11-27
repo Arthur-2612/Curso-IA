@@ -64,6 +64,22 @@ $$d(\mathbf{p}, \mathbf{q}) = \left( \sum_{i=1}^n |p_i - q_i|^p \right)^{1/p}$$
 - Quando $p = 1$: equivale a Manhattan.
 - Quando $p = 2$: equivale a Euclidiana.
 
+### 3.4 Ponderação por Distância (*Distance Weights*)
+
+No KNN padrão (`weights='uniform'`), todos os $k$ vizinhos têm exatamente o mesmo peso no voto da maioria. No entanto, um vizinho a 0.01 de distância frequentemente carrega muito mais relevância que outro a 4.5 de distância.
+
+Ao utilizar `weights='distance'`, cada vizinho recebe um peso proporcional ao inverso de sua distância:
+
+$$w_i = \frac{1}{d(\mathbf{x}_{\text{novo}}, \mathbf{x}_i)}$$
+
+Assim, vizinhos extremamente próximos exercem influência decisiva sobre o resultado final.
+
+### 3.5 Estruturas de Indexação Espacial: KD-Tree e Ball Tree
+
+Calcular distâncias contra todos os pontos por força bruta (*Brute Force*) tem custo $O(N \cdot D)$. Para acelerar a busca em bases de dados maiores:
+- **KD-Tree:** Divide o espaço em hiper-retângulos ortogonais aos eixos coordenados (excelente para até $\sim 20$ dimensões).
+- **Ball Tree:** Particiona o espaço em hiper-esferas aninhadas, superando o KD-Tree quando os dados residem em dimensões mais altas.
+
 ---
 
 ## 4. O Fator Crítico: Escalonamento de Características (*Feature Scaling*)
