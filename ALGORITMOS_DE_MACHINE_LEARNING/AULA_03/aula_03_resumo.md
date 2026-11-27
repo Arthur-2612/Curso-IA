@@ -66,6 +66,18 @@ A topologia do grafo define as independências condicionais através de 3 padrõ
 - Inicialmente, $A$ e $B$ são **independentes** (o regador estar ligado não tem relação com a chuva).
 - Porém, ao observar o colisor $C$ (saber que a grama está molhada), $A$ e $B$ tornam-se **dependentes**! Se olhamos a grama molhada e descobrimos que choveu muito, a probabilidade do regador ter sido ligado diminui. Esse fenômeno é conhecido como **"Explaining Away"** (descarte da causa concorrente).
 
+### 3.4 O Cobertor de Markov (*Markov Blanket*)
+
+Um dos conceitos teóricos mais elegantes das Redes Bayesianas é o **Markov Blanket**.
+
+Para qualquer nó $X$ em um grafo Bayesiano, o seu Cobertor de Markov é formado estritamente por:
+1. Seus **nós pais** diretos;
+2. Seus **nós filhos** diretos;
+3. Todos os **outros pais dos seus nós filhos** (cônjuges no grafo).
+
+> 🛡️ **Propriedade Fundamental:**  
+> Condicionado aos nós pertencentes ao seu Markov Blanket, o nó $X$ torna-se **completamente independente de todas as demais variáveis da rede inteira**! Em termos práticos de Machine Learning, para predizer o valor de $X$, nenhuma variável fora do seu cobertor de Markov contém qualquer informação preditiva adicional.
+
 ---
 
 ## 4. Tipos de Inferência em Redes Bayesianas
