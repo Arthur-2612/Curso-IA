@@ -64,6 +64,26 @@ $$Gini(S) = 1 - \sum_{i=1}^c p_i^2$$
 - **Divisão balanceada binária (50%/50%):** $Gini = 1 - (0.5^2 + 0.5^2) = 0.5$.
 - **Vantagem computacional:** O cálculo de Gini não utiliza logaritmos, sendo significativamente mais rápido para calcular do que a Entropia.
 
+### 2.3 A Fraqueza do Ganho de Informação e a Razão de Ganho (Gain Ratio - C4.5)
+
+O Ganho de Informação padrão ($IG$) possui um viés perigoso: ele favorece atributos com um número muito alto de valores distintos (alta cardinalidade), como o `ID_Cliente` ou `CPF`. Se dividirmos os dados pelo `CPF`, cada folha terá apenas 1 cliente, gerando pureza aparente de 100%, mas com generalização nula!
+
+O algoritmo **C4.5** resolve isso utilizando a **Razão de Ganho (*Gain Ratio*)**, que normaliza o $IG$ pela "entropia intrínseca" da própria divisão (*Split Information*):
+
+$$\text{SplitInfo}(S, A) = - \sum_{v \in \text{Valores}(A)} \frac{|S_v|}{|S|} \log_2 \left(\frac{|S_v|}{|S|}\right)$$
+
+$$\text{GainRatio}(S, A) = \frac{IG(S, A)}{\text{SplitInfo}(S, A)}$$
+
+Atributos com excesso de categorias distintas são severamente penalizados pelo alto valor no denominador, restaurando o equilíbrio.
+
+### 2.4 Poda por Complexidade de Custo (*Cost-Complexity Pruning* / $\alpha$)
+
+No Scikit-Learn, a poda pós-crescimento é parametrizada pelo coeficiente `ccp_alpha` ($\alpha \ge 0$), minimizando a função de custo:
+
+$$R_\alpha(T) = R(T) + \alpha |T|$$
+
+Onde $R(T)$ é a taxa de erro de classificação da árvore e $|T|$ é o número de folhas terminais. Valores maiores de $\alpha$ forçam a poda de nós menos informativos, resultando em árvores menores e mais generalistas.
+
 ---
 
 ## 3. O Problema do Overfitting (Superajuste)
