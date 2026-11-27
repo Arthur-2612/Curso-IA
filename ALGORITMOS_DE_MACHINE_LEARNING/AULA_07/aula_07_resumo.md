@@ -88,6 +88,12 @@ $$s(i) = \frac{b(i) - a(i)}{\max(a(i), b(i))}$$
   - Próximo de **0**: Ponto na fronteira de decisão entre dois clusters.
   - Valores **negativos**: Ponto provavelmente alocado no grupo errado.
 
+### 5.3 Métricas Alternativas: Calinski-Harabasz e Davies-Bouldin
+
+Além do Cotovelo e da Silhueta, a literatura estatística consagra outras duas métricas:
+- **Índice Calinski-Harabasz (Critério da Razão de Variâncias):** Razão entre a dispersão inter-cluster e intra-cluster. **Quanto maior o valor, mais densos e bem separados são os clusters.**
+- **Índice Davies-Bouldin:** Avalia a similaridade média entre cada cluster e o seu cluster mais próximo. **Quanto menor o valor (mais próximo de 0), melhor é a partição.**
+
 ---
 
 ## 6. Premissas e Limitações do K-Means
