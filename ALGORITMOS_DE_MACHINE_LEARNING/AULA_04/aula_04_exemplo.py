@@ -46,6 +46,7 @@ X_train, X_test, y_train, y_test = train_test_split(
 divisor("2. Treinamento da Árvore de Decisão (Gini, max_depth=3)")
 
 # Usamos max_depth=3 para manter a árvore concisa e evitar memorização (overfitting)
+# O parâmetro random_state=42 fixa a semente pseudo-aleatória, garantindo 100% de reproducibilidade dos resultados
 arvore = DecisionTreeClassifier(
     criterion="gini",
     max_depth=3,
