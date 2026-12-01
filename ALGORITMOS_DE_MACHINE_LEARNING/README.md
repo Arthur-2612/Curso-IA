@@ -1,5 +1,7 @@
 # Módulo 03 — Algoritmos de Machine Learning
 
+> 💡 **Objetivo:** Dominar os algoritmos de aprendizado de máquina mais importantes da ciência de dados, entendendo a matemática subjacente, as premissas teóricas e a implementação prática em Python.
+
 Bem-vindo ao módulo de **Algoritmos de Machine Learning**! Este repositório foi construído de forma estruturada e didática para proporcionar um entendimento profundo, prático e intuitivo dos principais algoritmos da ciência de dados.
 
 Cada aula contém:
