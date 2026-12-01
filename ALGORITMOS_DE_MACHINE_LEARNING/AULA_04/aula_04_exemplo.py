@@ -108,3 +108,12 @@ print(f"Árvore Sem Limite -> Profundidade: {arvore_livre.get_depth()}")
 print(f"  • Acurácia Treino: {acc_treino_livre:.2%} (memorizou 100% dos dados)")
 print(f"  • Acurácia Teste:  {acc_teste_livre:.2%}")
 print("\n-> Moral: Limitar a profundidade (regularização) produz modelos mais generalistas e estáveis!")
+
+# ==============================================================================
+# 7. PREDIÇÃO PARA UMA NOVA FLOR NUNCA VISTA
+# ==============================================================================
+divisor("7. Classificação de Nova Amostra")
+nova_flor = [[5.1, 3.5, 1.4, 0.2]]  # Medidas típicas de uma Iris Setosa
+classe_predita = arvore.predict(nova_flor)[0]
+print(f"Medidas fornecidas: {nova_flor[0]}")
+print(f"Espécie prevista pela árvore: {iris.target_names[classe_predita].upper()}")
