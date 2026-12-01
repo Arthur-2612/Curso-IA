@@ -126,4 +126,4 @@ print("\nOs 5 vizinhos mais próximos no histórico:")
 for rank, (dist, idx) in enumerate(zip(distancias[0], indices[0]), start=1):
     vizinho = X_train.iloc[idx]
     rotulo = y_train.iloc[idx]
-    print(f"  {rank}º Vizinho -> Idade: {vizinho['Idade']:.0f}, Salário: R$ {vizinho['Salario']:.0f} | Classe: {rotulo} (Dist: {dist:.3f})")
+    print(f"  {rank}º Vizinho -> Idade: {vizinho['Idade']:2.0f} anos | Salário: R$ {vizinho['Salario']:8.2f} | Classe: {rotulo} | Distância: {dist:.4f}")
