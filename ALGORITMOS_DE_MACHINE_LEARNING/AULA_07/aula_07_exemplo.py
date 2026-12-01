@@ -30,6 +30,7 @@ divisor("1. Criação de Dados Não Supervisionados (Sem Rótulos)")
 # - Gasto Anual Total (R$)
 # - Frequência de Compras Anuais
 np.random.seed(42)
+# O make_blobs gera (dados, rotulos_sinteticos); descartamos os rotulos (_) pois e um problema nao supervisionado
 X_bruto, _ = make_blobs(
     n_samples=300,
     centers=[[1500, 4], [6000, 18], [12000, 45], [3500, 28]],
