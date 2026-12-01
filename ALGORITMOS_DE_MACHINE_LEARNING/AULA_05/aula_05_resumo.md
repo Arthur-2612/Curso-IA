@@ -88,3 +88,13 @@ O Random Forest fornece uma métrica natural para medir quais variáveis são ma
 | **Objetivo principal** | **Reduzir a variância** (combate o overfitting) | **Reduzir o viés** (combate o underfitting) |
 | **Sensibilidade a ruído** | Muito robusto a outliers e ruído | Sensível a outliers (pode superajustar aos erros difíceis) |
 | **Ajuste de hiperparâmetros** | Fácil; raramente sofre com excesso de árvores | Requer sintonia fina minuciosa (learning rate, profundidade) |
+
+---
+
+## 7. Principais Hiperparâmetros do Random Forest no Scikit-Learn
+
+- `n_estimators`: Quantidade de árvores na floresta (padrão: 100). Mais árvores reduzem variância sem risco de overfitting adicional.
+- `max_features`: Número de variáveis aleatórias sorteadas por nó (`'sqrt'` para classificação, `1.0` ou `p/3` para regressão).
+- `max_depth`: Limite de profundidade de cada árvore individual para podar o comitê.
+- `oob_score`: Se `True`, avalia automaticamente o erro out-of-bag sem precisar de validação cruzada.
+- `n_jobs`: Número de núcleos da CPU usados no treino (`-1` para utilizar todos os núcleos em paralelo).
