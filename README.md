@@ -1,6 +1,19 @@
 # Repositório de Estudos — Curso de Inteligência Artificial & Machine Learning
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?logo=scikit-learn&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
+![Commits](https://img.shields.io/badge/Conventional-Commits-orange)
+
 Este repositório reúne os conteúdos, materiais de apoio, resumos teóricos aprofundados, implementações práticas em Python e notebooks interativos desenvolvidos durante o curso de **Inteligência Artificial e Machine Learning**.
+
+---
+
+## 📌 Acesso Rápido
+- 📘 [Módulo 1: Fundamentos de Machine Learning](MACHINE_LEARNING/)
+- 🤖 [Módulo 2: Algoritmos de Machine Learning](ALGORITMOS_DE_MACHINE_LEARNING/)
+- 🚀 [Script Master Consolidado](ALGORITMOS_DE_MACHINE_LEARNING/algoritmos_ml_consolidado.py)
+- ⚙️ [Instalação e Dependências](#-instalação-e-ambiente-virtual)
 
 O projeto é estruturado em módulos progressivos, garantindo tanto a compreensão matemática conceitual quanto a aplicação prática no código.
 
