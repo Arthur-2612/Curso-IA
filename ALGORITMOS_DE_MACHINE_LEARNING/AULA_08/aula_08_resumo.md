@@ -73,6 +73,9 @@ O algoritmo **Apriori** (proposto por Agrawal e Srikant em 1994) resolve essa ex
 
 Essa poda agressiva reduz em mais de 99% o espaço de busca, tornando o cálculo das regras extremamente rápido.
 
+> 💡 **Apriori vs. FP-Growth:**  
+> Embora o algoritmo Apriori seja o padrão clássico e intuitivo, para bases com milhões de transações o algoritmo **FP-Growth** (*Frequent Pattern Growth*) costuma ser utilizado como alternativa, pois comprime os dados em uma árvore (*FP-tree*) e evita varreduras repetidas em disco.
+
 ---
 
 ## 4. Aplicações Práticas no Mercado
