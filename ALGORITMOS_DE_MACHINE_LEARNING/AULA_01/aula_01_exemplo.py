@@ -14,7 +14,8 @@ import pandas as pd
 from sklearn.linear_model import LinearRegression
 from sklearn.metrics import r2_score, mean_squared_error
 
-def divisor(titulo: str):
+def divisor(titulo: str) -> None:
+    """Imprime um separador visual formatado no terminal."""
     print("\n" + "=" * 70)
     print(f" {titulo.upper()} ")
     print("=" * 70)

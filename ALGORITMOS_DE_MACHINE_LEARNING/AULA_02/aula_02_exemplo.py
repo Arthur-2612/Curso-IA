@@ -15,7 +15,8 @@ from sklearn.model_selection import train_test_split
 from sklearn.naive_bayes import GaussianNB
 from sklearn.metrics import accuracy_score, confusion_matrix, classification_report
 
-def divisor(titulo: str):
+def divisor(titulo: str) -> None:
+    """Imprime um separador visual formatado no terminal."""
     print("\n" + "=" * 70)
     print(f" {titulo.upper()} ")
     print("=" * 70)
