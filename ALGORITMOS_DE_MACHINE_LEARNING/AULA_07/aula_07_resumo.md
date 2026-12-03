@@ -52,7 +52,7 @@ O objetivo matemático do K-Means é minimizar a **Soma dos Quadrados Dentro dos
 $$\text{Inércia (WCSS)} = \sum_{j=1}^K \sum_{\mathbf{x}_i \in C_j} ||\mathbf{x}_i - \mu_j||^2$$
 
 - Quanto menor a Inércia, mais compactos e coesos são os grupos.
-- *Atenção:* Se definirmos $K = N$ (onde cada ponto vira seu próprio cluster), a Inércia será exatamente zero, mas o agrupamento será inútil!
+- *Atenção:* Se definirmos $K = N$ (onde cada ponto vira seu próprio cluster), a Inércia será exatamente zero, mas o agrupamento será inútil.
 
 ---
 
