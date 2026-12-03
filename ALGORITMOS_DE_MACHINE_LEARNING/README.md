@@ -49,5 +49,5 @@ Para rodar qualquer uma das aulas individualmente:
 ```bash
 python ALGORITMOS_DE_MACHINE_LEARNING/AULA_01/aula_01_exemplo.py
 python ALGORITMOS_DE_MACHINE_LEARNING/AULA_02/aula_02_exemplo.py
-# ... e assim por diante para todas as aulas!
+# ... e assim por diante para todas as aulas.
 ```
