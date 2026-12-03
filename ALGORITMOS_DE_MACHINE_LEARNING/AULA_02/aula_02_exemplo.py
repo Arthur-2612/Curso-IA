@@ -120,4 +120,4 @@ for i, paciente in novos_pacientes.iterrows():
     print(f"\nPaciente {i+1} [Idade: {paciente['Idade']:.0f}, Colest: {paciente['Colesterol']:.0f}, Pressao: {paciente['Pressao']:.0f}]:")
     print(f"  • Probabilidade Baixo Risco: {p_baixo:5.1f}%")
     print(f"  • Probabilidade Alto Risco:  {p_alto:5.1f}%")
-    print(f"  ==> Diagnóstico Final Previsto: {resultado}")
+    print(f"  ==> Diagnóstico Final Previsto: {resultado}.")
