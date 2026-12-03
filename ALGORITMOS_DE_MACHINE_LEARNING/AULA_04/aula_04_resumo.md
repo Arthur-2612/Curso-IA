@@ -66,7 +66,7 @@ $$Gini(S) = 1 - \sum_{i=1}^c p_i^2$$
 
 ### 2.3 A Fraqueza do Ganho de Informação e a Razão de Ganho (Gain Ratio - C4.5)
 
-O Ganho de Informação padrão ($IG$) possui um viés perigoso: ele favorece atributos com um número muito alto de valores distintos (alta cardinalidade), como o `ID_Cliente` ou `CPF`. Se dividirmos os dados pelo `CPF`, cada folha terá apenas 1 cliente, gerando pureza aparente de 100%, mas com generalização nula!
+O Ganho de Informação padrão ($IG$) possui um viés perigoso: ele favorece atributos com um número muito alto de valores distintos (alta cardinalidade), como o `ID_Cliente` ou `CPF`. Se dividirmos os dados pelo `CPF`, cada folha terá apenas 1 cliente, gerando pureza aparente de 100%, mas com generalização nula.
 
 O algoritmo **C4.5** resolve isso utilizando a **Razão de Ganho (*Gain Ratio*)**, que normaliza o $IG$ pela "entropia intrínseca" da própria divisão (*Split Information*):
 
