@@ -13,8 +13,8 @@ Antes de construir uma equação preditiva, é mandatório investigar se existe 
 
 | Conceito | O que mede? | Tem direção de causa/efeito? | Escala |
 | :--- | :--- | :---: | :---: |
-| **Correlação (Pearson $r$)** | A força e o sentido da associação linear entre duas variáveis | ❌ Não (simétrica: $r(x,y) = r(y,x)$) | -1 a +1 |
-| **Regressão Linear** | A forma funcional da relação ($y = f(x)$) para fins de predição e inferência | ✅ Sim ($x$ explica ou prevê $y$) | Mesma unidade de $y$ |
+| **Correlação (Pearson $r$)** | A força e o sentido da associação linear entre duas variáveis. | ❌ Não (simétrica: $r(x,y) = r(y,x)$) | -1 a +1 |
+| **Regressão Linear** | A forma funcional da relação ($y = f(x)$) para fins de predição e inferência. | ✅ Sim ($x$ explica ou prevê $y$) | Mesma unidade de $y$ |
 
 > ⚠️ **Princípio Fundamental:** *"Correlação não implica causalidade"*. Duas variáveis podem apresentar alta correlação devido a uma terceira variável oculta (variável de confusão) ou mera coincidência estatística.
 
