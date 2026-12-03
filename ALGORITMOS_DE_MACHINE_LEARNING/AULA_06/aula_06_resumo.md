@@ -84,7 +84,7 @@ Calcular distâncias contra todos os pontos por força bruta (*Brute Force*) tem
 
 ## 4. O Fator Crítico: Escalonamento de Características (*Feature Scaling*)
 
-> 🚨 **REGRA DE OURO DO KNN:** O KNN é extremamente vulnerável a disparidades de escala entre as variáveis!
+> 🚨 **REGRA DE OURO DO KNN:** O KNN é extremamente vulnerável a disparidades de escala entre as variáveis.
 
 Imagine um dataset com duas variáveis:
 - `Idade`: varia de 18 a 80 (escala de dezenas).
