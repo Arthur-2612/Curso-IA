@@ -85,7 +85,7 @@ print(f"Erro Médio Quadrático (MSE):      {mse:.2f}")
 print(f"Raiz do Erro Médio (RMSE):        {rmse:.2f} pontos")
 print("\n-> Interpretação do R²:")
 print(f"   {r2 * 100:.2f}% da variação nas notas dos alunos é explicada diretamente")
-print("   pela quantidade de horas de estudo dedicadas!")
+print("   pela quantidade de horas de estudo dedicadas.")
 
 # ==============================================================================
 # 5. PREDIÇÃO COM DADOS NOVOS (INFERÊNCIA)
