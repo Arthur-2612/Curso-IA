@@ -76,7 +76,7 @@ Para qualquer nó $X$ em um grafo Bayesiano, o seu Cobertor de Markov é formado
 3. Todos os **outros pais dos seus nós filhos** (cônjuges no grafo).
 
 > 🛡️ **Propriedade Fundamental:**  
-> Condicionado aos nós pertencentes ao seu Markov Blanket, o nó $X$ torna-se **completamente independente de todas as demais variáveis da rede inteira**! Em termos práticos de Machine Learning, para predizer o valor de $X$, nenhuma variável fora do seu cobertor de Markov contém qualquer informação preditiva adicional.
+> Condicionado aos nós pertencentes ao seu Markov Blanket, o nó $X$ torna-se **completamente independente de todas as demais variáveis da rede inteira**. Em termos práticos de Machine Learning, para predizer o valor de $X$, nenhuma variável fora do seu cobertor de Markov contém qualquer informação preditiva adicional.
 
 ---
 
