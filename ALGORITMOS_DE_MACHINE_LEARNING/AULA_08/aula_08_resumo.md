@@ -47,7 +47,7 @@ $$\text{Lift}(X \implies Y) = \frac{\text{Confiança}(X \implies Y)}{\text{Supor
 
 O **Lift** é a métrica mais decisiva para validar a regra:
 - **$\text{Lift} = 1.0$:** Os eventos são **estatisticamente independentes**. A compra de $X$ não exerce nenhuma influência sobre a compra de $Y$ (a coocorrência decorre de mero acaso).
-- **$\text{Lift} > 1.0$:** Há uma **associação positiva forte**. A compra de $X$ impulsiona diretamente a compra de $Y$! Quanto maior o Lift, mais potente é a regra.
+- **$\text{Lift} > 1.0$:** Há uma **associação positiva forte**. A compra de $X$ impulsiona diretamente a compra de $Y$. Quanto maior o Lift, mais potente é a regra.
 - **$\text{Lift} < 1.0$:** Há uma **associação negativa (substituição)**. Clientes que compram $X$ têm menor propensão a comprar $Y$ (ex: duas marcas concorrentes de refrigerante).
 
 ---
