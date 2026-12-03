@@ -64,7 +64,7 @@ Para resolver isso, aplica-se a **Suavização de Laplace (Laplace Smoothing)**,
 
 $$\hat{P}(x_i \mid C) = \frac{\text{contagem}(x_i, C) + \alpha}{\text{total}(C) + \alpha \cdot K}$$
 
-Dessa forma, nenhum termo jamais terá probabilidade zero!
+Dessa forma, nenhum termo jamais terá probabilidade zero.
 
 ---
 
