@@ -12,7 +12,9 @@ Este repositório reúne os conteúdos, materiais de apoio, resumos teóricos ap
 ## 📌 Acesso Rápido
 - 📘 [Módulo 1: Fundamentos de Machine Learning](MACHINE_LEARNING/).
 - 🤖 [Módulo 2: Algoritmos de Machine Learning](ALGORITMOS_DE_MACHINE_LEARNING/).
-- 🚀 [Script Master Consolidado](ALGORITMOS_DE_MACHINE_LEARNING/algoritmos_ml_consolidado.py).
+- 🧠 [Módulo 3: Tópicos Avançados de Machine Learning](TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/).
+- 🚀 [Script Master Consolidado — Algoritmos](ALGORITMOS_DE_MACHINE_LEARNING/algoritmos_ml_consolidado.py).
+- 🌟 [Script Master Consolidado — Tópicos Avançados](TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/topicos_avancados_ml_consolidado.py).
 - ⚙️ [Instalação e Dependências](#-instalação-e-ambiente-virtual).
 
 O projeto é estruturado em módulos progressivos, garantindo tanto a compreensão matemática conceitual quanto a aplicação prática no código.
