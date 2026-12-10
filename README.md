@@ -80,6 +80,21 @@ python ALGORITMOS_DE_MACHINE_LEARNING/algoritmos_ml_consolidado.py
 
 ---
 
+## 🧠 Módulo: Tópicos Avançados de Machine Learning
+
+Assim como os módulos anteriores, cada uma das 8 aulas de **Tópicos Avançados** reúne:
+1. **Slides Originais (.pdf):** Material completo de Engenharia de Atributos, PCA, Intervalos de Confiança, Teste de Hipótese, Matriz de Custo, Validação de Clusters, Multilabel, Desbalanceamento e AutoML.
+2. **Resumo Teórico (.md):** Explicação detalhada das fórmulas, critérios estatísticos e decisões de negócio.
+3. **Exemplo Prático (.py):** Scripts autônomos e reproduzíveis em Python aplicando cada conceito em bases reais (`credit_simple.csv`, `Musica.csv`, `insurance.csv`, `Churn_treino.csv`).
+4. **Notebooks Interativos (.ipynb) & Módulos Auxiliares:** Inclui `hopkins.py`, `metric.py`, `visual_assessment_of_tendency.py` e notebooks de AutoML/H2O.
+
+### 🌟 Script Master Consolidado (Tópicos Avançados)
+```bash
+python TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/topicos_avancados_ml_consolidado.py
+```
+
+---
+
 ## 💻 Instalação e Ambiente Virtual
 
 Recomenda-se o uso de um ambiente virtual Python (3.10+):
