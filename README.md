@@ -46,7 +46,19 @@ Curso-IA/
 │   ├── AULA_07/ (K-Means Clustering & Cotovelo / Silhueta)
 │   └── AULA_08/ (Algoritmo Apriori & Regras de Associação)
 │
-├── requirements.txt                         # Dependências do projeto (scikit-learn, pandas, numpy)
+├── TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/   # Módulo 3: Tópicos Avançados de Machine Learning
+│   ├── README.md                            # Guia específico do módulo
+│   ├── topicos_avancados_ml_consolidado.py  # Script master unificando os 8 tópicos avançados
+│   ├── AULA_01/ (Engenharia de Atributos, PCA & Seleção de Atributos)
+│   ├── AULA_02/ (Variabilidade de Modelos & Intervalos de Confiança)
+│   ├── AULA_03/ (Avaliação de Desempenho & Teste de Hipótese Z)
+│   ├── AULA_04/ (Matriz de Custo & Classificação Sensível ao Custo)
+│   ├── AULA_05/ (Técnicas Avançadas de Clusters: Hopkins, VAT, Dunn)
+│   ├── AULA_06/ (Classificação Multilabel & Métricas: Exact Match, Hamming Loss)
+│   ├── AULA_07/ (Datasets Desbalanceados: Undersampling, Oversampling & SMOTE)
+│   └── AULA_08/ (AutoML, Tuning de Hiperparâmetros & Multi-Fidelity)
+│
+├── requirements.txt                         # Dependências do projeto (scikit-learn, pandas, numpy, scipy)
 └── .gitignore                               # Configuração de arquivos ignorados no controle de versão
 ```
 
