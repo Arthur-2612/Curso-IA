@@ -56,3 +56,5 @@ Execute o exemplo completo em Python desta aula (reproduzindo a matriz de custo 
 ```bash
 python TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/AULA_04/aula_04_exemplo.py
 ```
+
+> 💡 **Dica prática:** Em produção, reavalie periodicamente o limiar (*threshold*) sempre que os custos financeiros de FP ou FN mudarem.
