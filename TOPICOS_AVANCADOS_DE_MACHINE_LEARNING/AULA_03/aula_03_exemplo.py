@@ -104,3 +104,5 @@ if res_real["rejeita_h0"]:
     print("• Conclusão: Há diferença estatisticamente significante (p < 0.05) — avalie se o ganho justifica o tempo extra!")
 else:
     print("• Conclusão: Não há diferença estatisticamente significante — prefira o modelo mais simples e rápido!")
+
+# Fim da demonstração do Teste Z bicaudal para comparação entre classificadores.
