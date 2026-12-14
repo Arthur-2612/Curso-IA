@@ -69,3 +69,5 @@ python TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/AULA_05/aula_05_exemplo.py
 ```
 
 Consulte também os notebooks originais `Cluster.ipynb`, `BestCluster.ipynb` e os módulos auxiliares `hopkins.py`, `metric.py` e `visual_assessment_of_tendency.py`.
+
+> ⚠️ **Atenção:** Como Hopkins, Silhueta e Dunn dependem de distâncias euclidianas, padronize os atributos com `StandardScaler` antes de agrupar.
