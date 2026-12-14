@@ -124,3 +124,6 @@ Todos os commits do repositório seguem rigorosamente a convenção do [Conventi
 - `docs:` Adição ou aprimoramento de arquivos Markdown de resumo, slides em PDF ou notebooks.
 - `refactor:` Padronizações estruturais de nomenclatura e organização.
 - `chore:` Configurações auxiliares de ambiente, `.gitignore` e dependências.
+
+---
+*Mantido para fins de estudo contínuo em Inteligência Artificial e Machine Learning.*
