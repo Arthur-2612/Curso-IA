@@ -90,3 +90,5 @@ print(f"\n30 Execuções Aleatórias Independentes:")
 print(f"  • Acurácia média:   {media_real:.2%} (desvio padrão = {desvio_real:.2%})")
 print(f"  • IC 95% Média:     [{lo_m:.2%}, {hi_m:.2%}] (±{m_m:.2%})")
 print("\n💡 Conclusão: Reportar sempre o intervalo de confiança dá segurança real ao ROI do projeto!")
+
+# Fim da demonstração de Intervalos de Confiança (nível de confiança padrão: 95%).
