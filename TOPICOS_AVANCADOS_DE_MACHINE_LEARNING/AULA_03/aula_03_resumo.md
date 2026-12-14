@@ -68,3 +68,5 @@ Execute o exemplo completo em Python desta aula (reproduzindo o cálculo dos sli
 ```bash
 python TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/AULA_03/aula_03_exemplo.py
 ```
+
+> 📌 **Lembrete:** O nível de significância (\$\alpha = 0{,}05\$) controla a probabilidade máxima tolerada de cometer um Erro Tipo I (rejeitar \\$ quando ela é verdadeira).
