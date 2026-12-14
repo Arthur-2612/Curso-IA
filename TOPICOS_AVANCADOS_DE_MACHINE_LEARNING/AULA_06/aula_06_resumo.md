@@ -82,3 +82,5 @@ python TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/AULA_06/aula_06_exemplo.py
 ```
 
 Consulte também o notebook original `Multilabel.ipynb`.
+
+> 💡 **Dica prática:** Além de *Exact Match* e *Hamming Loss*, acompanhe também `F1-Micro` e `F1-Macro` para avaliar o equilíbrio entre rótulos frequentes e raros.
