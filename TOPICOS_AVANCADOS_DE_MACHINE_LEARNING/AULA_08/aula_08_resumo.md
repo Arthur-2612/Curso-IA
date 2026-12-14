@@ -72,3 +72,5 @@ python TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/AULA_08/aula_08_exemplo.py
 ```
 
 Consulte também os notebooks originais `AutoML.ipynb` e `AutoMLH2O.ipynb`.
+
+> 📌 **Boas práticas:** Fixe sempre `random_state` durante o tuning para garantir experimentos reproduzíveis e comparações justas entre estratégias.
