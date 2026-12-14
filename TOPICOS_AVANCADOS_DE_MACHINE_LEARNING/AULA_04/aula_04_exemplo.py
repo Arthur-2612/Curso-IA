@@ -88,3 +88,5 @@ print("\n🌟 Resultado da Otimização:")
 print(f"• Limiar padrão (0.50):      Custo = R$ {custo_padrao:,.2f}")
 print(f"• Melhor limiar ({melhor_threshold:.2f}):      Custo = R$ {menor_custo:,.2f}")
 print(f"• Economia gerada no teste:  R$ {custo_padrao - menor_custo:,.2f}")
+
+# Fim da demonstração de Matriz de Custo e otimização de limiar de decisão.
