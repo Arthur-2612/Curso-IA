@@ -76,3 +76,5 @@ python TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/AULA_01/aula_01_exemplo.py
 ```
 
 Consulte também os notebooks originais da aula: `EngAtributos.ipynb`, `PCA.ipynb` e `SelecaoAtributos.ipynb`.
+
+> 💡 **Dica prática:** Sempre aplique `fit_transform` no conjunto de treino e apenas `transform` no conjunto de teste para evitar *data leakage*.
