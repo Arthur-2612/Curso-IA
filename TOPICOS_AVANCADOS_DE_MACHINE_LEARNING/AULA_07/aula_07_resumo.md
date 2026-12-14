@@ -59,3 +59,5 @@ python TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/AULA_07/aula_07_exemplo.py
 ```
 
 Consulte também o notebook original `Unbal.ipynb`.
+
+> 💡 **Dica prática:** Ao usar validação cruzada em bases desbalanceadas, prefira `StratifiedKFold` e aplique reamostragem dentro de um `Pipeline` por fold.
