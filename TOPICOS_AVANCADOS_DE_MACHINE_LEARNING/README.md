@@ -48,3 +48,5 @@ python TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/AULA_01/aula_01_exemplo.py
 python TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/AULA_02/aula_02_exemplo.py
 # ... e assim por diante até a AULA_08.
 ```
+
+> ✅ Todos os scripts `aula_XX_exemplo.py` são autônomos e podem ser executados diretamente a partir da raiz do repositório.
