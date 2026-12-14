@@ -120,3 +120,5 @@ scores_chi2 = pd.Series(seletor_chi2.scores_, index=wine.feature_names).sort_val
 print("\nTop 5 atributos segundo Qui-Quadrado (Chi2):")
 for nome, valor in scores_chi2.head(5).items():
     print(f"  • {nome:<30} | Chi2    = {valor:8.2f}")
+
+# Fim da demonstração de Engenharia de Atributos, PCA e Seleção Estatística.
