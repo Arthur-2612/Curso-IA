@@ -71,3 +71,5 @@ Execute o exemplo completo em Python desta aula (reproduzindo os cálculos dos s
 ```bash
 python TOPICOS_AVANCADOS_DE_MACHINE_LEARNING/AULA_02/aula_02_exemplo.py
 ```
+
+> 📌 **Valores críticos de Z mais comuns:** 90% → `1,645` | 95% → `1,96` | 99% → `2,576`.
