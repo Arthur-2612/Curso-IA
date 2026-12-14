@@ -23,3 +23,6 @@ htmlcov/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Checkpoints temporários de Jupyter Notebooks
+.ipynb_checkpoints/
